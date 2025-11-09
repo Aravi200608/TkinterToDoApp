@@ -1,0 +1,18 @@
+[
+    {
+        "task": "buy groceries",
+        "completed": true
+    },
+    {
+        "task": "finish project report",
+        "completed": true
+    },
+    {
+        "task": "call mom",
+        "completed": true
+    },
+    {
+        "task": "schedule dentist appontment",
+        "completed": true
+    }
+]
